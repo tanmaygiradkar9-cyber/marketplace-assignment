@@ -1,0 +1,40 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f8; color: #1c1c1c; }
+a { text-decoration: none; }
+
+/* Top bar */
+.navbar { background: #fff; border-bottom: 1px solid #e3e6e8; padding: 12px 24px; display: flex; align-items: center; gap: 20px; }
+.navbar a { color: #003c3c; font-size: 14px; }
+.brand { font-weight: 700; font-size: 18px; }
+.spacer { flex: 1; }
+.btn-sell { border: 2px solid #1a9c9c; border-radius: 20px; padding: 6px 16px; font-weight: 700; }
+
+.container { max-width: 1100px; margin: 0 auto; padding: 24px 16px; }
+
+/* Sign up and Add Listing card */
+.auth-page { display: flex; justify-content: center; }
+.auth-card { background: #fff; width: 100%; max-width: 380px; padding: 28px; border-radius: 8px; display: grid; gap: 10px; }
+.auth-card h2 { margin: 0; text-align: center; }
+.auth-card .sub { text-align: center; font-size: 13px; color: #666; margin: 0 0 8px; }
+.auth-card label { font-size: 12px; color: #333; }
+.auth-card input, .auth-card select, .auth-card textarea { padding: 10px; border: 1px solid #d5d8dc; border-radius: 6px; font-size: 14px; }
+.auth-card button { background: #5b5bf0; color: #fff; border: none; padding: 11px; border-radius: 6px; font-size: 14px; cursor: pointer; }
+.error { color: red; font-size: 13px; }
+
+/* Category chips */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 20px; }
+.chip { background: #fff; border: 1px solid #d5d8dc; border-radius: 16px; padding: 5px 14px; font-size: 13px; color: #003c3c; }
+.chip.active { background: #003c3c; color: #fff; }
+
+/* Listing cards */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+.card { background: #fff; border: 1px solid #e3e6e8; border-radius: 6px; padding: 14px; display: grid; gap: 8px; }
+.card-top { display: flex; justify-content: space-between; align-items: center; }
+.tag { background: #003c3c; color: #fff; font-size: 11px; padding: 3px 8px; border-radius: 3px; }
+.type { font-size: 11px; color: #666; }
+.price { font-weight: 700; color: #003c3c; font-size: 17px; }
+.card-name { font-size: 14px; }
+.location { font-size: 12px; color: #555; }
+.btn-outline { text-align: center; border: 1.5px solid #003c3c; color: #003c3c; border-radius: 4px; padding: 7px; font-size: 13px; font-weight: 700; }
+
+/* Detail page */
+.detail { background: #fff; border-radius: 8px; padding: 24px; display: grid; gap: 10px; }
